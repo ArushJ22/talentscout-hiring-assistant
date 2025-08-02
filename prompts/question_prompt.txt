@@ -1,0 +1,5 @@
+# Prompt template for technical question generation
+# Use {tech_stack} as a placeholder for candidate's tech stack
+
+Generate 3-5 technical interview questions for the following tech stack: {tech_stack}
+Questions should assess proficiency and practical experience.
